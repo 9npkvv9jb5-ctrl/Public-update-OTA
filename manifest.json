@@ -1,9 +1,9 @@
 {
   "device": "TuneBoss-Race-Panel",
-  "version": "1.0.5",
+  "version": "1.0.7",
   "board": "esp32s3_dev",
   "display": "ES3C28P",
   "firmware": "https://raw.githubusercontent.com/9npkvv9jb5-ctrl/Public-update-OTA/main/firmware/firmware.bin",
-  "sha256": "9699715317cae0316ee3918aaf9a3afdaf20465fb6b80d4416df5816783554fc",
+  "sha256": "d2b8f216d3f72ac25764288787bfbe13cdb33cb6e8a1377d1a49f87c597a2e61",
   "release_notes": "TuneBoss Race Panel firmware update"
 }
