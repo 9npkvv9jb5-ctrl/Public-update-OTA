@@ -1,1 +1,9 @@
-
+{
+  "device": "TuneBoss-Race-Panel",
+  "version": "1.0.0",
+  "board": "esp32s3_dev",
+  "display": "ES3C28P",
+  "firmware": "firmware/firmware.bin",
+  "sha256": "",
+  "release_notes": "TuneBoss Race Panel OTA V1"
+}
