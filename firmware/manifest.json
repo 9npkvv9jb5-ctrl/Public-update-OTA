@@ -1,6 +1,6 @@
 {
   "device": "TuneBoss-Race-Panel",
-  "version": "1.0.0",
+  "version": "4.0.7",
   "board": "esp32s3_dev",
   "display": "ES3C28P",
   "firmware": "firmware/firmware.bin",
