@@ -1,6 +1,6 @@
 {
-  "version": "4.0.7",
+  "version": "4.0.8",
   "firmware_url": "https://raw.githubusercontent.com/9npkvv9jb5-ctrl/Public-update-OTA/main/firmware/firmware.bin",
-  "sha256": "41185b4807bd541e9a6e57ad35b09947176f7d0d326f0b6451beb3341cdcfa3c",
+  "sha256": "2afd9bde582bf8120480371c320db340ac092598a0442ed6a46f79e0d935de67",
   "size": 1459168
 }
